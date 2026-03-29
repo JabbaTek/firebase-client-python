@@ -1,0 +1,10 @@
+{
+  "firebase": {
+    "api_key": "your-firebase-web-api-key",
+    "database_url": "https://your-project-id-default-rtdb.firebaseio.com",
+    "email": "user@example.com",
+    "password": "your-password",
+    "timeout_seconds": 30
+  }
+}
+
